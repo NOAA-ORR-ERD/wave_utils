@@ -34,6 +34,9 @@ Repository = "https://github.com/NOAA-ORR-ERD/wave_utils"
 [tool.hatch.version]
 source = "vcs"
 
+[tool.hatch.build.hooks.vcs]
+version-file = "wave_utils/_version.py"
+
 [tool.hatch.build.targets.wheel]
 packages = ["wave_utils"]
 

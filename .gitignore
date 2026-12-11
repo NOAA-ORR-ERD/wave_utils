@@ -1,5 +1,8 @@
 README.html
 
+# dynamic version file
+wave_utils/_version.py
+
 # For OS-X
 .DS_Store
 
