@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wave_utils"
+description = "Utilities for computing properties of ocean waves"
+readme = "README.rst"
+requires-python = ">=3.12"
+license = { text = "Public Domain" }
+authors = [
+  { name = "Chris Barker", email = "chris.barker@noaa.gov" },
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "License :: Public Domain",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python",
+  "Topic :: Utilities",
+  "Topic :: Scientific/Engineering",
+]
+dynamic = ["version"]
+
+dependencies = [
+  "numpy",
+]
+
+[project.urls]
+Homepage = "https://github.com/NOAA-ORR-ERD/wave_utils"
+Repository = "https://github.com/NOAA-ORR-ERD/wave_utils"
+"Download URL" = "https://github.com/ChrisBarker-NOAA/wave_utils/archive/v0.1.1.tar.gz"
+
+[tool.hatch.version]
+source = "vcs"
+
+[tool.hatch.build.targets.wheel]
+packages = ["wave_utils"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/wave_utils",
+  "/README.rst",
+  "/LICENCE.txt",
+]
